@@ -9,7 +9,7 @@
 <sup>✉</sup>Corresponding author
 
 [![Project Page](https://img.shields.io/badge/Project-Page-a22799)](https://artificer-ai-lab.github.io/AMiND)
-![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.24836-b31b1b)](https://arxiv.org/abs/2612.24836)
 [![PDF](https://img.shields.io/badge/PDF-Paper-555555)](https://artificer-ai-lab.github.io/AMiND/paper/AMiND.pdf)
 [![Video](https://img.shields.io/badge/Video-2%20min-1c1b1a)](https://artificer-ai-lab.github.io/AMiND/assets/video/amind_full_light.mp4)
 
@@ -30,7 +30,7 @@ World action models (WAMs) jointly predict future video and actions. Most WAMs a
 @article{wang2026amind,
   title   = {Mind the Cache: Agentic KV Memory Control for World Action Models},
   author  = {Wang, Junyan and Liu, Zheyuan and Miao, Bo and Ji, Kangyi and Chen, Qi and Bai, Yang and Hu, Bingzhang and Zhang, Xinyu and Zheng, Feng and van den Hengel, Anton and Gong, Dong},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.24836},
   year    = {2026}
 }
 ```
